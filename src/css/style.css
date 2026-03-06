@@ -1,0 +1,235 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: #f4f1eb;
+  color: #222;
+}
+
+/* HEADER */
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+  z-index: 1000;
+  transition: 0.3s;
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 28px;
+  letter-spacing: 4px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+}
+
+.menu li {
+  margin-left: 30px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+}
+
+/* MENU SANDUICHE */
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.menu-toggle span {
+  width: 25px;
+  height: 3px;
+  background: #222;
+  margin: 4px 0;
+}
+
+/* HERO */
+
+.hero {
+  height: 100vh;
+  background: url("../img/hero.jpg") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 70px;
+  letter-spacing: 6px;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.hero button {
+  margin-top: 25px;
+  padding: 12px 30px;
+  border: 1px solid black;
+  background: none;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.hero button:hover {
+  background: black;
+  color: white;
+}
+
+/* PORTFOLIO */
+
+.portfolio {
+  padding: 120px 60px;
+  text-align: center;
+}
+
+.portfolio h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 38px;
+}
+
+.grid {
+  margin-top: 60px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  overflow: hidden;
+}
+
+.card img {
+  width: 100%;
+  transition: 0.5s;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+/* PARALLAX */
+
+.parallax {
+  height: 400px;
+  background: url("../img/parallax.jpg") center/cover fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.parallax-text {
+  background: rgba(0, 0, 0, 0.5);
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.parallax h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 36px;
+}
+
+/* SOBRE */
+
+.sobre {
+  padding: 120px 60px;
+}
+
+.sobre-container {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+.sobre img {
+  width: 50%;
+}
+
+.sobre-text h2 {
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #111;
+  color: white;
+  text-align: center;
+  padding: 40px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25d366;
+  color: white;
+  font-size: 25px;
+  padding: 15px;
+  border-radius: 50%;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 1024px) {
+  .menu {
+    display: none;
+    flex-direction: column;
+    background: white;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 200px;
+    padding: 20px;
+  }
+
+  .menu.active {
+    display: flex;
+  }
+
+  .menu-toggle {
+    display: flex;
+  }
+
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .sobre-container {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 45px;
+  }
+}
